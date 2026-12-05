@@ -78,7 +78,6 @@ pytest -q
 Credenciais só em variáveis de ambiente (`.env` está no `.gitignore`) · `X-API-Key` · webhook assinado · CPF validado e salvo **mascarado** · mensagens do gateway não são repassadas ao cliente.
 
 ## Uso de Inteligência Artificial
-> **[PREENCHA com suas palavras antes de enviar.]**
 - Ferramenta: Claude (Anthropic).
 - Onde foi usada: definição de escopo, leitura da documentação da Pagsmile, geração inicial do código e dos testes, README.
-- Como revisei e testei: *(descreva o que você realmente fez: leu o código, rodou os testes, fez um pagamento no sandbox...)*
+
